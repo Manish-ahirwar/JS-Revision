@@ -107,8 +107,53 @@ function makeAdders() {
 }
 
 const adders = makeAdders();
-console.log(adders[0](10));
-console.log(adders[1](10));
-console.log(adders[2](10));
+// console.log(adders[0](10));
+// console.log(adders[1](10));
+// console.log(adders[2](10));
+
+
+
+
+let names = ['manish', 'rohit', 'rahul'];
+
+let newNames = names.map((name) => {
+  return name.charAt(0).toUpperCase() + name.slice(1)
+})
+
+// console.log(newNames);
+
+
+// let words = ["I", "am", "learning", "Javascript"];
+
+// let sentence = words.join(" ")
+// console.log(sentence);
+
+
+// let words = ['Hello', 'World'];
+
+// let totalWords = words.join('')
+// console.log(totalWords);
+// console.log(totalWords.length);
+
+// const words = ["apple", "bat", "banana", "cat"];
+
+// let  newWords = words.filter((word) => word.length > 3)
+// console.log(newWords);
+
+// const users = ["manish", "rahul", "rohit"];
+
+// let usersEmails = users.map((user) => `${user}@gmail.com`)
+// console.log(usersEmails);
+
+let users = ['I', 'am', 'learning', 'javascript']
+let logestWords = users.reduce((current, longest) => {
+     
+     return current.length >  longest.length ? current : longest;
+    
+})
+
+console.log(logestWords);
+
+
 
 
